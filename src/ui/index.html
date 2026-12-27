@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'">
+<title>Anom</title>
+<link rel="stylesheet" href="ui.css">
+</head>
+<body>
+<header>
+  <div id="strip">
+    <div id="tabs" role="tablist" aria-label="Tabs"></div>
+    <button id="new-tab" class="icon" aria-label="New tab" title="New tab (⌘T)"><svg viewBox="0 0 16 16"><path d="M8 3v10M3 8h10"/></svg></button>
+  </div>
+  <div id="bar">
+    <button id="back" class="icon" aria-label="Back" title="Back (⌘[)"><svg viewBox="0 0 16 16"><path d="M10 3 5 8l5 5"/></svg></button>
+    <button id="forward" class="icon" aria-label="Forward" title="Forward (⌘])"><svg viewBox="0 0 16 16"><path d="m6 3 5 5-5 5"/></svg></button>
+    <button id="refresh" class="icon" aria-label="Refresh as someone new" title="Refresh as someone new (⌘R)"><svg viewBox="0 0 16 16"><path d="M13 8a5 5 0 1 1-1.6-3.7M13 2.5v3h-3"/></svg></button>
+    <form id="address-form"><input id="address" type="text" aria-label="Address or search" placeholder="Search or enter an address" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></form>
+    <button id="disguise" aria-expanded="false" title="Show disguise (⌘I)"><canvas class="face" width="40" height="40" aria-hidden="true"></canvas><span id="exit"></span></button>
+  </div>
+</header>
+<div id="notice" role="alert" hidden><p id="notice-text"></p><button id="notice-no"></button><button id="notice-yes"></button></div>
+<main>
+  <section id="stage" aria-live="polite">
+    <canvas class="face" id="big-face" width="360" height="360" aria-hidden="true"></canvas>
+    <div id="words">
+      <h1 id="headline"></h1>
+      <p id="detail"></p>
+      <button id="retry" hidden>Try again</button>
+    </div>
+  </section>
+  <aside id="panel" hidden aria-label="Current disguise">
+    <h2>Hide from this site</h2>
+    <div class="switches">
+      <button class="switch" id="address-on" role="switch"><span>Address<small id="address-on-note"></small></span><i></i></button>
+      <button class="switch" id="device" role="switch"><span>Device<small id="device-note"></small></span><i></i></button>
+      <button class="switch" id="media" role="switch"><span>Camera and mic names<small id="media-note"></small></span><i></i></button>
+      <button class="switch" id="clock" role="switch"><span>Time zone<small id="clock-note"></small></span><i></i></button>
+      <button class="switch" id="traces" role="switch"><span>Graphics and sound traces<small id="traces-note"></small></span><i></i></button>
+    </div>
+    <h2>Block</h2>
+    <div class="switches">
+      <button class="switch" id="ads" role="switch"><span>Ads and trackers<small id="ads-note"></small></span><i></i></button>
+    </div>
+    <h2>What sites see</h2>
+    <dl id="facts"></dl>
+    <p id="wiped"></p>
+  </aside>
+</main>
+<script src="ui.js"></script>
+</body>
+</html>
