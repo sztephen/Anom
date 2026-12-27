@@ -4,6 +4,10 @@ A disposable Chromium browser for macOS. Every time you open it, open a tab or r
 
 ## Run
 
+You need a Mac, [Node.js](https://nodejs.org) and the [Cloudflare WARP](https://one.one.one.one) app.
+
+    git clone https://github.com/sztephen/Anom.git
+    cd Anom
     npm install
     npm start          # run from source
     npm run build      # make dist/Anom-darwin-arm64/Anom.app
@@ -63,3 +67,7 @@ If WARP drops, pages fail to load. There is no automatic fallback to your real a
 - Following links keeps the identity, otherwise sites would break. A page that reloads itself keeps it too.
 - Signing in to an account identifies you, whatever the disguise.
 - Downloads you save, and anything you copy, stay on your Mac.
+
+## License
+
+You can read, use, change and share Anom for any noncommercial purpose, under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). Commercial use isn't allowed. The bundled ad-blocking rules belong to their authors and have [their own terms](THIRD_PARTY.md).

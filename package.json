@@ -3,6 +3,7 @@
   "productName": "Anom",
   "version": "1.0.0",
   "description": "A disposable Chromium browser: new device, new exit IP and no stored data on every open and refresh.",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "main": "src/main.js",
   "private": true,
   "scripts": {
